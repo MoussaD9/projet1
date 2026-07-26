@@ -1,0 +1,91 @@
+body {
+    font-family: roboto, sans-serif;
+    margin: 0; 
+    padding: 0;
+    color: white;
+}
+.header {
+    background-color: #0f001a;
+    padding: 10px;    
+}
+.titre {
+    color: white;
+    text-align: center;
+    margin: 0;
+}
+.nav {
+    background:linear-gradient(to right, #29024a, #9f06ce);
+    padding: 1px;
+    margin-top: 15px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+    gap: 10px;
+}
+.menu li a {
+    text-decoration: none;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.menu li a:hover {
+    background-color: #020004;
+}
+.footer {
+    background-color: #0f001a;
+    padding: 10px;
+    text-align: center;
+}
+main {
+    padding: 20px;
+    background-color: #0f001a;
+    text-align: center;
+    text-decoration: dashed;
+}
+#home {
+    background-color:linear-gradient(to right, #29024a, #9f06ce);
+    padding: 20px;
+    text-align: center;
+    border:outset #0f001a;
+}
+#work {
+    background-color:linear-gradient(to right, #23013f , #9f06ce);
+    padding: 20px;
+    text-align: center;
+    border:outset #0f001a;
+}
+.video {
+    max-width: 100%;
+    height: auto;
+    border:ridge #9f06ce;
+}
+.travail {
+    max-width: 100%;
+    height: auto;
+    border:ridge #9f06ce;
+}
+.tabl {
+    width: 30%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border:ridge #9f06ce;
+}
+#contact {
+    max-width: 30%px;
+    margin: 0 auto;
+    text-align: left;
+}
+.Titre {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.footer {
+    background-color: #0f001a;
+    padding: 10px;
+    text-align: center;
+    border:ridge #9f06ce;
+}

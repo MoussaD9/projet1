@@ -2,20 +2,23 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mon portfolio</title>
 </head>
 <body>
    <!-- Navigation --> 
- <header>
-    <nav>
-        
-        <a href="#home">Home</a></li>
-        <a href="#about">Projects</a></li>
-        <a href="#work">Skills</a></li>
-        <a href="#resume">Contact</a></li>
-        <a href="#contact">Contact</a></li>
-     </nav>
+ <header class="header"> 
+        <h1 class="titre">Mon Portfolio</h1>    
+    <nav class="nav">
+     <ul class="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+     </ul>
+    </nav>
 </header>
     <main>
         <!-- Section Home -->
@@ -38,11 +41,11 @@
         <section id="work">
             <h2>Mon Travail</h2>
             <p>IMAGE ET VIDEO</p><br>
-            <p> <video width="1000" height="500" controls> 
+            <p class="video"> <video width="900" height="500" controls> 
          <source src="VID_20260715_122111_355 1.mp4" type="video/mp4" />
             </video> </p><br>
             <h3>Mon Image</h3>
-            <img src="b5bb0d167c499510950ee01646203c8b.jpg" alt="Mon travail" width="1000" height="600" />
+            <img class="travail" src="b5bb0d167c499510950ee01646203c8b.jpg" alt="Mon travail" width="1000" height="600" />
         </section>
 
         <!-- Resume -->
@@ -56,7 +59,7 @@
         Je suis motivé à développer mes compétences et à réaliser des projets de qualité.
     </p>
 
-            <table>
+            <table class="tabl">
                 <tr>
                     <th>Compétence</th>
                     <th>Niveau</th>
@@ -74,7 +77,7 @@
 
         <!-- Section Contact -->
         <section id="contact">
-            <h2>Contactez-moi</h2>
+            <h2 class="titre">Contactez-moi</h2>
             <form action="#" method="post">
                 <label for="nom">Nom:</label>
                 <input type="text" id="nom" name="nom" required><br>
@@ -89,8 +92,9 @@
             </form>
         </section>
     </main>
-    <footer>
+    <footer class="footer">
         <p> 2026 Mon Portfolio. Tous droits réservés.</p>
+        <a href="https://www.linkedin.com/in/moussa-diagne-2b0a1b1b6/" target="_blank">LinkedIn</a>
     </footer>
 </body>
 </html>
